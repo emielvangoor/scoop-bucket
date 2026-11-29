@@ -1,18 +1,18 @@
 {
-  "version": "0.11.0",
+  "version": "0.11.1",
   "description": "Keyboard-first terminal client for Paseo coding agents",
   "homepage": "https://github.com/emielvangoor/paseo-tui",
   "license": "Apache-2.0",
   "notes": "paseo-tui needs a Paseo daemon (the Paseo desktop app runs one) and Node.js or the Paseo app.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/emielvangoor/paseo-tui/releases/download/v0.11.0/paseo-tui_windows_amd64.zip",
-      "hash": "d8a8891456a7b876d352a8b0890ad0b77d6f0e37183674ea8efd99078d9709c6",
+      "url": "https://github.com/emielvangoor/paseo-tui/releases/download/v0.11.1/paseo-tui_windows_amd64.zip",
+      "hash": "59e31e9d85c83cd4a5f723dc180a26f32b30e6373ef24b0be31619c057528b93",
       "extract_dir": "paseo-tui_windows_amd64"
     },
     "arm64": {
-      "url": "https://github.com/emielvangoor/paseo-tui/releases/download/v0.11.0/paseo-tui_windows_arm64.zip",
-      "hash": "9a02b7d62d6a47034622199ddf5d2d022647760258ae804f3edff5eada7ebf9e",
+      "url": "https://github.com/emielvangoor/paseo-tui/releases/download/v0.11.1/paseo-tui_windows_arm64.zip",
+      "hash": "b4a5050d91b43f797d68e62dd4c476d5648acdf199d4966cf26d142631414a3d",
       "extract_dir": "paseo-tui_windows_arm64"
     }
   },
